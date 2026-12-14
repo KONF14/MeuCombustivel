@@ -1,0 +1,11 @@
+<Shell
+    x:Class="MeuCombustivel.AppShell"
+    xmlns:local="clr-namespace:MeuCombustivel"
+    Title="MeuCombustivel">
+
+    <ShellContent
+        Title="Home"
+        ContentTemplate="{DataTemplate local:MainPage}"
+        Route="MainPage" />
+
+</Shell>
